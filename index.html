@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="utf-8">
+<title>Mes devoirs</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#14121d"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent"><meta name="apple-mobile-web-app-title" content="Mes devoirs"><link rel="manifest" href="manifest.json"><link rel="apple-touch-icon" href="icon-192.png">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Sour+Gummy:wght@300;400;500&display=swap">
+<style>
+:root{color-scheme:dark;--bg:#14121d;--card:#1e1a2b;--ink:#ece8f5;--mut:#a59fbb;--acc:#b9a4e6;--acc2:#3a3058;--bd:#322b47;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+
+
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Georgia,"Times New Roman",serif;max-width:640px;margin:auto;padding:12px 14px 90px}
+h2{font-size:20px;margin:6px 0 10px}
+nav{position:fixed;bottom:0;left:0;right:0;display:flex;background:var(--card);border-top:1px solid var(--bd);padding-bottom:env(safe-area-inset-bottom,0px);z-index:5}
+nav button{flex:1;padding:14px 4px;border:0;background:none;color:var(--mut);font:600 15px system-ui,sans-serif}
+nav button.on{color:var(--acc);box-shadow:inset 0 3px 0 var(--acc)}
+.card{background:var(--card);border:1px solid var(--bd);border-radius:14px;padding:14px;margin:10px 0}
+label{display:block;font:600 14px system-ui,sans-serif;color:var(--mut);margin:12px 0 4px}
+input,textarea{width:100%;font:16px Georgia,serif;padding:10px;border:1px solid var(--bd);border-radius:10px;background:var(--bg);color:var(--ink)}
+textarea{min-height:70px}
+button.b{font:600 15px system-ui,sans-serif;padding:11px 16px;border-radius:10px;border:1px solid var(--acc);background:var(--acc);color:var(--bg);margin:4px 6px 4px 0}
+button.s{background:none;color:var(--acc)}
+button.x{background:none;border:0;color:var(--mut);font-size:14px;padding:4px 8px}
+.big{font-size:30px;line-height:1.3;text-align:center;padding:50px 10px;min-height:230px;display:flex;align-items:center;justify-content:center;cursor:pointer}
+.ctr{text-align:center;color:var(--mut);font:14px system-ui,sans-serif}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.chip{font:14px system-ui,sans-serif;padding:7px 11px;border-radius:99px;border:1px solid var(--bd);background:var(--card);color:var(--ink)}
+.chip.on{background:var(--acc);color:var(--bg);border-color:var(--acc)}
+.dot{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:5px}
+.def{font:13px system-ui,sans-serif;color:var(--mut);margin:2px 0 8px 4px}
+.dis{border-bottom:1px solid var(--bd);padding:8px 0}
+.dis label{margin:0;display:flex;gap:10px;align-items:flex-start;font:600 15px system-ui,sans-serif;color:var(--ink)}
+.dis input{width:20px;height:20px;margin-top:2px;flex:none}
+.small{font:13px system-ui,sans-serif;color:var(--mut)}
+.row{display:flex;justify-content:space-between;gap:8px;align-items:flex-start}
+.tag{display:inline-block;font:12px system-ui,sans-serif;background:var(--acc2);color:var(--ink);border-radius:6px;padding:2px 7px;margin:2px 3px 0 0}
+nav button{font-size:14px}
+.sg,.sg h2,.sg p,.sg input,.sg button,.sg .b,.sg .chip,.sg .ctr{font-family:"Sour Gummy",system-ui,sans-serif}
+.zen{margin:14px 0;padding:70px 26px;min-height:300px;display:flex;align-items:center;justify-content:center;text-align:center;border-radius:28px;cursor:pointer;background:radial-gradient(circle at 50% 40%,var(--acc2),var(--card) 75%);border:1px solid var(--bd)}
+.zt{font:300 28px/1.7 "Sour Gummy",Georgia,serif;letter-spacing:.03em;color:var(--ink);animation:fi 1.4s ease}
+@keyframes fi{from{opacity:0}to{opacity:1}}
+.bwrap{height:310px;display:flex;justify-content:center;align-items:flex-start;margin:10px 0}
+.bub{width:150px;height:150px;border-radius:50%;display:flex;align-items:center;justify-content:center;text-align:center;font:400 18px "Sour Gummy",Georgia,serif;color:#1e1a2b;background:radial-gradient(circle at 35% 30%,#ece3fd,#b9a4e6 70%);border:0;box-shadow:0 0 50px #7d68b8aa;transform:translateY(130px) scale(.7)}
+@media (prefers-reduced-motion:reduce){.zt{animation:none}}
+.bub{background:#b9a4e6;box-shadow:none;border:0}
+.bwrap2{width:100%;height:min(62vh,440px);display:flex;justify-content:center;align-items:flex-start}
+.sess{position:fixed;inset:0;background:var(--bg);z-index:20;display:flex;flex-direction:column;align-items:center;justify-content:center;padding-bottom:70px}
+button.stopb{position:absolute;bottom:calc(env(safe-area-inset-bottom,0px) + 24px);border:1px solid var(--bd);border-radius:99px;padding:9px 26px;color:var(--mut);font-size:15px}
+
+:root{--bg:#0f0d17;--card:#1a1726;--card2:#262138;--bd:#2b2640}
+body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,system-ui,sans-serif;background:radial-gradient(120% 55% at 50% 0%,#2a2145 0%,#0f0d17 62%) fixed;padding-bottom:120px}
+h2{font-size:28px;font-weight:700;letter-spacing:-.02em;margin:14px 2px 14px}
+.card{background:var(--card);border:0;border-radius:22px;padding:18px;box-shadow:0 1px 0 #ffffff0d inset,0 10px 30px #0006}
+label{font:600 12px system-ui,sans-serif;text-transform:uppercase;letter-spacing:.08em}
+.dis label{text-transform:none;letter-spacing:0;font-size:15px}
+input,textarea{font:16px -apple-system,system-ui,sans-serif;background:#120f1c;border:1px solid transparent;border-radius:14px;padding:13px}
+input:focus,textarea:focus{outline:0;border-color:var(--acc)}
+.dis input{padding:0;background:none;accent-color:var(--acc)}
+nav{left:14px;right:14px;bottom:calc(env(safe-area-inset-bottom,0px) + 10px);border-radius:26px;background:#1a1726cc;-webkit-backdrop-filter:blur(18px);backdrop-filter:blur(18px);border:1px solid #ffffff14;padding:5px;gap:4px}
+nav button{border-radius:20px;padding:12px 2px;font-size:13px}
+nav button.on{background:#b9a4e624;box-shadow:none}
+button.b{border:0;border-radius:99px;padding:12px 22px;background:var(--acc);color:#1e1a2b}
+button.b.s{background:#b9a4e620;color:var(--acc)}
+.chip{border:0;background:var(--card2);padding:9px 14px}
+.chip.on{background:var(--acc);color:#1e1a2b}
+.tag{border-radius:99px;padding:3px 11px;font-size:12.5px}
+.zen{border:0;border-radius:34px;background:radial-gradient(circle at 50% 30%,#3a3058aa,#1a1726 75%)}
+button.stopb{background:#ffffff0d}
+</style></head><body>
+<div id="app"></div>
+<nav><button data-t="p">Phrases</button><button data-t="j">Situations</button><button data-t="g">Positif</button><button data-t="r">Respirer</button></nav>
+<script>
+const W={"Joyeux":["#e8b923",["Excité","Enjoué","Énergique","Curieux","Optimiste","Amusé","Inspiré"]],
+"Paisible":["#5fae8a",["Serein","Calme","Soulagé","Reconnaissant","Aimant","Pensif","Confiant"]],
+"Fort":["#d98a3d",["Respecté","Valorisé","Courageux","Important","Fier","Capable","Sûr de moi"]],
+"Fâché":["#d2503f",["Critique","Distant","Frustré","Agressif","Furieux","Jaloux","Trahi","Humilié"]],
+"Triste":["#4f7fc4",["Seul","Vulnérable","Désespéré","Coupable","Déprimé","Blessé","Honteux","Abandonné"]],
+"Effrayé":["#8a64b8",["Insécure","Faible","Rejeté","Menacé","Anxieux","Dépassé","Inquiet","Inférieur"]]};
+const D=[["Devoirs et obligations","Se fixer des règles rigides avec « je dois », « il faut », « je ne devrais jamais »."],
+["Pensée tout ou rien","Voir les situations en deux catégories opposées, sans nuances."],
+["Généralisation excessive","Tirer une conclusion générale à partir d'une situation isolée."],
+["Filtre mental","Se concentrer sur les éléments négatifs en négligeant les positifs."],
+["Disqualification du positif","Minimiser ou rejeter les expériences positives en leur attribuant peu de valeur."],
+["Lecture de pensée","Croire savoir ce que les autres pensent sans preuve suffisante."],
+["Exagération (dramatisation) et minimisation","Amplifier ses erreurs ou difficultés et minimiser ses qualités, réussites ou aspects positifs."],
+["Raisonnement émotionnel","Considérer que ce que l'on ressent constitue une preuve de la réalité."],
+["Erreurs d'étiquetage","Attribuer une étiquette globale et négative à soi-même ou à autrui à partir d'un comportement ou d'une erreur."],
+["Personnalisation","Se sentir excessivement responsable d'une situation ou de ses conséquences."],
+["Catastrophisation","Anticiper le pire scénario et en surestimer les conséquences."],
+["Prédiction de l'avenir","Anticiper qu'un événement négatif va se produire comme s'il était certain."],
+["Pensée dichotomique morale","Évaluer les comportements selon des catégories rigides de bien ou de mal, sans tenir compte du contexte."],
+["Intolérance à l'incertitude","Avoir de la difficulté à accepter de ne pas savoir ou de ne pas pouvoir tout contrôler."]];
+const DEF=["Good enough","J'ai le choix de mon comportement","Stop à la cascade","Nuances tes pensées","Mes pensées ne sont pas des vérités"];
+const L=(k,d)=>{try{const v=localStorage.getItem(k);return v?JSON.parse(v):d}catch(e){return d}};
+const S=(k,v)=>{try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}};
+let st={tab:"p",ph:L("ph",DEF),i:0,jr:L("jr",[]),gd:L("gd",[]),form:null,edit:false,gf:null};
+const esc=s=>String(s??"").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const nowL=()=>{const d=new Date();d.setMinutes(d.getMinutes()-d.getTimezoneOffset());return d.toISOString().slice(0,16)};
+const fmt=s=>{try{return new Date(s).toLocaleString("fr-CA",{dateStyle:"medium",timeStyle:"short"})}catch(e){return s}};
+const blank=()=>({id:Date.now(),dt:nowL(),sit:"",pen:"",emo:[],comp:"",dis:[]});
+function render(){
+ document.querySelectorAll("nav button").forEach(b=>b.classList.toggle("on",b.dataset.t===st.tab));
+ const a=document.getElementById("app");
+ if(st.tab!=="r")stopB();a.className=(st.tab==="p"||st.tab==="r")?"sg":"";a.innerHTML=st.tab==="p"?vP():st.tab==="j"?vJ():st.tab==="g"?vG():vR();if(st.tab==="p")a.insertAdjacentHTML("beforeend",vB());
+ window.scrollTo(0,0);
+}
+function vP(){
+ const n=st.ph.length,p=st.ph[st.i]||"";
+ let h=`<h2>Phrases clés</h2>`;
+ if(!n)h+=`<div class="card ctr">Aucune phrase. Ajoute-en une ci-dessous.</div>`;
+ else h+=`<div class="zen" onclick="nx(1)"><div class="zt">${esc(p)}</div></div>
+ <div class="ctr">${st.i+1} / ${n} · touche la carte pour la suivante</div>
+ <div class="ctr" style="margin:10px 0"><button class="b s" onclick="nx(-1)">Précédente</button><button class="b" onclick="nx(1)">Suivante</button></div>`;
+ h+=`<div class="card"><label style="margin-top:0">Ajouter une phrase</label><input id="np" placeholder="Ma phrase…"><button class="b" onclick="addP()">Ajouter</button></div>
+ <div class="card"><b style="font:600 15px system-ui">Mes phrases</b>`+st.ph.map((x,k)=>`<div class="row dis"><span>${esc(x)}</span><button class="x" onclick="delP(${k})">Retirer</button></div>`).join("")+`</div>`;
+ return h;
+}
+function nx(d){const n=st.ph.length;if(!n)return;st.i=(st.i+d+n)%n;render()}
+function addP(){const v=document.getElementById("np").value.trim();if(!v)return;st.ph.push(v);S("ph",st.ph);st.i=st.ph.length-1;render()}
+function delP(k){st.ph.splice(k,1);S("ph",st.ph);st.i=0;render()}
+function vJ(){
+ if(!st.form){
+  let h=`<h2>Situations</h2><button class="b" onclick="newJ()">Nouvelle situation</button>`;
+  if(!st.jr.length)h+=`<div class="card ctr">Rien de noté pour l'instant.</div>`;
+  [...st.jr].sort((a,b)=>b.dt.localeCompare(a.dt)).forEach(e=>{
+   h+=`<div class="card"><div class="row"><b style="font:600 14px system-ui">${fmt(e.dt)}</b><span><button class="x" onclick="editJ(${e.id})">Modifier</button><button class="x" onclick="delJ(${e.id})">Supprimer</button></span></div>
+   <p style="margin:6px 0"><b>Situation :</b> ${esc(e.sit)}</p>
+   ${e.pen?`<p style="margin:6px 0"><b>Pensées :</b> ${esc(e.pen)}</p>`:""}
+   <div>${e.emo.map(x=>`<span class="tag">${esc(x)}</span>`).join("")}</div>
+   ${e.comp?`<p style="margin:6px 0"><b>Comportement :</b> ${esc(e.comp)}</p>`:""}
+   <div>${e.dis.map(x=>`<span class="tag" style="background:var(--bd)">${esc(x)}</span>`).join("")}</div></div>`});
+  return h;
+ }
+ const f=st.form;
+ let h=`<h2>${st.edit?"Modifier":"Nouvelle"} situation</h2>
+ <label>Date et heure de la situation</label><input type="datetime-local" id="fd" value="${f.dt}">
+ <label>Situation</label><textarea id="fs">${esc(f.sit)}</textarea>
+ <label>Pensées spontanées</label><textarea id="fp">${esc(f.pen)}</textarea>
+ <label>Émotions (plusieurs possibles)</label>`;
+ for(const [c,[col,list]] of Object.entries(W)){
+  h+=`<div style="margin:8px 0 4px" class="small"><span class="dot" style="background:${col}"></span>${c}</div><div class="chips">`+
+  [c,...list].map(x=>`<button class="chip ${f.emo.includes(x)?"on":""}" onclick="tg('emo','${x.replace(/'/g,"\\'")}')">${x}</button>`).join("")+`</div>`;
+ }
+ h+=`<label>Comportement</label><textarea id="fc">${esc(f.comp)}</textarea>
+ <label>Distorsions cognitives (plusieurs possibles)</label><div class="card" style="padding:4px 12px">`+
+ D.map(([n,d])=>`<div class="dis"><label><input type="checkbox" ${f.dis.includes(n)?"checked":""} onchange="tg('dis','${n.replace(/'/g,"\\'")}',true)">${n}</label><div class="def">${d}</div></div>`).join("")+`</div>
+ <button class="b" onclick="saveJ()">Enregistrer</button><button class="b s" onclick="st.form=null;render()">Annuler</button>`;
+ return h;
+}
+function keep(){const f=st.form;if(!f)return;const g=i=>document.getElementById(i);if(g("fd")){f.dt=g("fd").value;f.sit=g("fs").value;f.pen=g("fp").value;f.comp=g("fc").value}}
+function tg(k,v,noRender){keep();const a=st.form[k],i=a.indexOf(v);i<0?a.push(v):a.splice(i,1);if(!noRender){const y=scrollY;render();scrollTo(0,y)}}
+function newJ(){st.form=blank();st.edit=false;render()}
+function editJ(id){st.form=JSON.parse(JSON.stringify(st.jr.find(e=>e.id===id)));st.edit=true;render()}
+function delJ(id){if(!st.conf||st.conf!==id){st.conf=id;alert_("Touche encore « Supprimer » pour confirmer.");return}st.jr=st.jr.filter(e=>e.id!==id);st.conf=0;S("jr",st.jr);render()}
+function alert_(m){const d=document.createElement("div");d.textContent=m;d.style.cssText="position:fixed;top:calc(env(safe-area-inset-top,0px) + 10px);left:10px;right:10px;background:var(--acc);color:var(--bg);padding:12px;border-radius:10px;font:600 14px system-ui;z-index:9";document.body.appendChild(d);setTimeout(()=>d.remove(),2200)}
+function saveJ(){keep();const f=st.form;if(!f.sit.trim()&&!f.pen.trim()){alert_("Écris au moins la situation ou tes pensées.");return}
+ const i=st.jr.findIndex(e=>e.id===f.id);i<0?st.jr.push(f):st.jr[i]=f;S("jr",st.jr);st.form=null;render()}
+function vG(){
+ const f=st.gf;
+ if(f)return `<h2>${f.edit?"Modifier":"Nouveau"} moment positif</h2><label>Date et heure</label><input type="datetime-local" id="gd" value="${f.dt}">
+ <label>Ce qui m'est arrivé de positif</label><textarea id="gt" style="min-height:110px">${esc(f.t)}</textarea>
+ <button class="b" onclick="saveG()">Enregistrer</button><button class="b s" onclick="st.gf=null;render()">Annuler</button>`;
+ let h=`<h2>Ce qui est positif</h2><button class="b" onclick="st.gf={id:Date.now(),dt:nowL(),t:''};render()">Ajouter</button>`;
+ if(!st.gd.length)h+=`<div class="card ctr">Note ici ce qui s'est bien passé, même petit.</div>`;
+ [...st.gd].sort((a,b)=>b.dt.localeCompare(a.dt)).forEach(e=>{h+=`<div class="card"><div class="row"><b style="font:600 14px system-ui">${fmt(e.dt)}</b><span><button class="x" onclick="editG(${e.id})">Modifier</button><button class="x" onclick="delG(${e.id})">Supprimer</button></span></div><p style="margin:6px 0">${esc(e.t)}</p></div>`});
+ return h;
+}
+function saveG(){const f=st.gf;f.dt=document.getElementById("gd").value;f.t=document.getElementById("gt").value;if(!f.t.trim()){alert_("Écris quelque chose.");return}
+ const i=st.gd.findIndex(e=>e.id===f.id);delete f.edit;i<0?st.gd.push(f):st.gd[i]=f;S("gd",st.gd);st.gf=null;render()}
+function editG(id){st.gf={...st.gd.find(e=>e.id===id),edit:true};render()}
+function delG(id){if(st.confG!==id){st.confG=id;alert_("Touche encore « Supprimer » pour confirmer.");return}st.gd=st.gd.filter(e=>e.id!==id);st.confG=0;S("gd",st.gd);render()}
+let br={on:false,t:null,r:L("br",[4,6])};
+function vR(){const o=(a,b)=>`<button class="chip ${br.r[0]===a?"on":""}" onclick="setR(${a},${b})">Inspire ${a} s · Expire ${b} s</button>`;
+ return `<h2>Respirer</h2><div class="bwrap"><div class="bub" id="bub"><span id="bt">Prête ?</span></div></div>
+ <div class="ctr"><button class="b" id="bb" onclick="togB()">Commencer</button></div>
+ <div class="row" style="justify-content:center;gap:22px;margin-top:12px"><div class="ctr">Inspire (s)<br><input type="number" min="1" max="20" value="${br.r[0]}" onchange="setT(0,this.value)" style="width:84px;text-align:center;margin-top:4px"></div><div class="ctr">Expire (s)<br><input type="number" min="1" max="20" value="${br.r[1]}" onchange="setT(1,this.value)" style="width:84px;text-align:center;margin-top:4px"></div></div>
+ <p class="ctr">La bulle monte quand tu inspires et descend quand tu expires. Suis-la doucement.</p>`}
+function setT(i,v){v=Math.max(1,Math.min(20,Math.round(+v)||1));br.r[i]=v;S("br",br.r);if(!br.on)render()}
+function stopB(){clearInterval(br.t);br.on=false;const b=document.getElementById("bub"),t=document.getElementById("bt"),k=document.getElementById("bb");if(b){b.style.transition="transform 1s ease";b.style.transform="translateY(130px) scale(.7)"}if(t)t.textContent="Prête ?";if(k)k.textContent="Commencer"}
+function togB(){if(br.on){stopB();return}br.on=true;document.getElementById("bb").textContent="Arrêter";requestAnimationFrame(()=>runB(0))}
+function runB(ph){const b=document.getElementById("bub"),t=document.getElementById("bt");if(!b||!br.on)return;const d=br.r[ph],w=ph?"Expire":"Inspire";b.style.transition=`transform ${d}s ease-in-out`;b.style.transform=ph?"translateY(130px) scale(.7)":"translateY(0) scale(1.15)";let s=d;t.textContent=w+" "+s;clearInterval(br.t);br.t=setInterval(()=>{s--;if(s>0){t.textContent=w+" "+s}else{clearInterval(br.t);runB(1-ph)}},1000)}
+let brm=L("brm",5);
+function vR(){
+ if(br.on)return `<div class="sess"><div class="bwrap2"><div class="bub" id="bub"></div></div><button class="x stopb" onclick="stopB()">Stop</button></div>`;
+ const f=(l,i,v,mx)=>`<div class="ctr">${l}<br><input type="number" id="${i}" min="1" max="${mx}" value="${v}" style="width:84px;text-align:center;margin-top:4px"></div>`;
+ return `<h2>Respirer</h2><div class="row" style="justify-content:center;gap:18px;margin-top:16px">${f("Durée (min)","tm",brm,60)}${f("Inspire (s)","ti",br.r[0],20)}${f("Expire (s)","te",br.r[1],20)}</div><div class="ctr" style="margin-top:26px"><button class="b" onclick="togB()">Commencer</button></div>`}
+function stopB(){clearTimeout(br.t);clearTimeout(br.e);try{br.w&&br.w.release()}catch(e){}const was=br.on;br.on=false;if(was&&st.tab==="r")render()}
+function togB(){const g=i=>+document.getElementById(i).value,cl=v=>Math.max(1,Math.min(20,Math.round(v)||1));
+ br.r=[cl(g("ti")),cl(g("te"))];brm=Math.max(1,Math.min(60,Math.round(g("tm"))||5));S("br",br.r);S("brm",brm);
+ br.on=true;render();
+ try{navigator.wakeLock.request("screen").then(l=>br.w=l).catch(()=>{})}catch(e){}
+ const b=document.getElementById("bub");br.h=b.parentNode.clientHeight-150;b.style.transform=`translateY(${br.h}px) scale(.7)`;b.offsetHeight;
+ br.e=setTimeout(stopB,brm*60000);runB(0)}
+function runB(ph){const b=document.getElementById("bub");if(!b||!br.on)return;const d=br.r[ph];b.style.transition=`transform ${d}s ease-in-out`;b.style.transform=ph?`translateY(${br.h}px) scale(.7)`:"translateY(0) scale(1.15)";clearTimeout(br.t);br.t=setTimeout(()=>runB(1-ph),d*1000)}
+function vB(){return `<div class="card"><b>Sauvegarde</b><p class="small" style="margin:6px 0 10px">Enregistre un fichier avec tes phrases, situations et moments positifs. Fais-le régulièrement.</p><button class="b" onclick="sauv()">Sauvegarder dans mon téléphone</button><button class="b s" onclick="document.getElementById('rf').click()">Restaurer</button><input type="file" id="rf" accept=".json,application/json" hidden onchange="resto(this)"></div>`}
+async function sauv(){const o={v:1,ph:st.ph,jr:st.jr,gd:st.gd,br:br.r,brm};const name=`mes-devoirs-${new Date().toISOString().slice(0,10)}.json`;const file=new File([JSON.stringify(o)],name,{type:"application/json"});
+ try{if(navigator.canShare&&navigator.canShare({files:[file]})){await navigator.share({files:[file],title:name});return}}catch(e){if(e&&e.name==="AbortError")return}
+ const u=URL.createObjectURL(file),l=document.createElement("a");l.href=u;l.download=name;document.body.appendChild(l);l.click();l.remove();setTimeout(()=>URL.revokeObjectURL(u),4000);alert_("Sauvegarde prête.")}
+function resto(inp){const f=inp.files[0];if(!f)return;const r=new FileReader();r.onload=()=>{try{const o=JSON.parse(r.result);if(!Array.isArray(o.jr)||!Array.isArray(o.gd)||!Array.isArray(o.ph))throw 0;st.ph=o.ph;st.jr=o.jr;st.gd=o.gd;st.i=0;S("ph",o.ph);S("jr",o.jr);S("gd",o.gd);if(Array.isArray(o.br)){br.r=o.br;S("br",o.br)}if(o.brm){brm=o.brm;S("brm",brm)}render();alert_("Données restaurées.")}catch(e){alert_("Fichier non valide.")}};r.readAsText(f)}
+document.querySelectorAll("nav button").forEach(b=>b.onclick=()=>{keep();st.tab=b.dataset.t;render()});
+render();
+if("serviceWorker"in navigator)navigator.serviceWorker.register("sw.js").catch(()=>{});
+</script></body></html>
